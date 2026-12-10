@@ -35,3 +35,11 @@ Open [http://localhost:3000](http://localhost:3000).
 | `CONVENTIONS.md`   | The build rules. Read first.                                        |
 | `AGENTS.md`        | Next.js version notes for agents                                    |
 | `OPTIMIZATION.md`  | Why `Asset`'s Rive loading is gated behind LCP, with the measurements |
+
+
+## 🚧 Pre-release Notice
+This is a 0.x unstable release.
+Public APIs can break without prior notice.
+Do not run this on production critical workloads.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
